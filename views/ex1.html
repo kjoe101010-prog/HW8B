@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 1 – Jaime's Sample Form</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <h1>Jaime's Sample Form</h1>
+
+  <form id="contactForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label>Payment Type:</label><br>
+    <input type="radio" id="cash" name="payment" value="Cash">
+    <label for="cash">Cash</label><br>
+    <input type="radio" id="credit" name="payment" value="Credit Card">
+    <label for="credit">Credit Card</label><br>
+    <input type="radio" id="google" name="payment" value="Google Pay">
+    <label for="google">Google Pay</label><br>
+    <input type="radio" id="apple" name="payment" value="Apple Pay">
+    <label for="apple">Apple Pay</label><br><br>
+
+    <input type="checkbox" id="subscribe" name="subscribe">
+    <label for="subscribe">Sign me up for special promotions</label><br><br>
+
+    <label for="location">Preferred Location:</label>
+    <select id="location" name="location">
+      <option value="Orange County">Orange County</option>
+      <option value="Los Angeles">Los Angeles</option>
+      <option value="San Diego">San Diego</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+  </form>
+
+  <p id="message"></p>
+
+  <p><a href="/">Link to Start Page</a></p>
+
+  <script src="/ex1.js"></script>
+</body>
+</html>
